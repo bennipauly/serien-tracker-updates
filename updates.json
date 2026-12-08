@@ -106,6 +106,11 @@
           "version": "2.4.3",
           "update_link": "https://github.com/bennipauly/serien-tracker-updates/releases/download/v2.4.3/serien-tracker-2.4.3.xpi",
           "update_hash": "sha256:ad6d8b19e79ef119ada2eb4f41c263eadcbf6b7c9c46eef8cab1a84596d18615"
+        },
+        {
+          "version": "2.4.4",
+          "update_link": "https://github.com/bennipauly/serien-tracker-updates/releases/download/v2.4.4/serien-tracker-2.4.4.xpi",
+          "update_hash": "sha256:1d16f69c326067091579c0d67c4dd450fd76ac1e6e2a47c113bbf4409a4468d9"
         }
       ]
     }
